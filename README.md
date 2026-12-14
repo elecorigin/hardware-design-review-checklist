@@ -31,6 +31,7 @@ The copy-pasteable Markdown checklist in [`checklist.md`](./checklist.md) covers
 - **Full 55-Point Guide (with rationale for each check):** [Hardware Design Review Checklist: 55 Checks Before You Build](https://elecorigin.com/hardware-design-review-checklist/)
 - **Design Review vs. Factory DFM:** [Hardware Design Review Before You Build](https://elecorigin.com/hardware-design-review/)
 - **Companion Firmware Handover Reference:** [Sample Firmware Delivery & Bench Acceptance Package](https://elecorigin.com/firmware-delivery-sample/) (hardware-revision pairing, reproducible builds, and bench pass/fail criteria)
+- **Companion GitHub Repo (Firmware Handover):** [elecorigin/firmware-handover-template](https://github.com/elecorigin/firmware-handover-template)
 
 ## Contributing
 
